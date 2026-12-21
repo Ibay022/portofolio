@@ -1130,3 +1130,24 @@ body::before {
         display: flex !important;
     }
 }
+
+/* Live Project Logo Frame */
+.live-logo-frame {
+    background: var(--slate-50);
+    border: 1px solid var(--slate-200);
+    border-radius: 12px;
+    padding: 14px;
+    height: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+}
+
+.live-logo-img {
+    max-height: 100%;
+    max-width: 100%;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
