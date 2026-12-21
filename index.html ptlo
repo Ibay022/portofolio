@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arif Handayani Firmansyah — Portofolio IT & Digitalisasi Sistem</title>
+    <meta name="description" content="Portofolio Profesional Arif Handayani Firmansyah - Pengalaman IT, Infrastruktur, Digitalisasi Sistem Bisnis, dan Jasa Pengembangan Web/App berbasis AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="brand">
+                <span class="brand-badge">AH</span>
+                <span class="brand-text">Arif Handayani</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#profil">Profil</a>
+                <a href="#pengalaman">Pengalaman</a>
+                <a href="#proyek-live">Proyek Live</a>
+                <a href="#layanan">Layanan Jasa</a>
+                <a href="#digitalisasi">Digitalisasi</a>
+                <a href="#keahlian">Keahlian</a>
+                <a href="#kontak" class="btn btn-primary btn-sm">Hubungi Saya</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-bg-blur"></div>
+            <div class="container hero-content">
+                <div class="badge-pill">
+                    <span class="dot"></span>
+                    IT Infrastructure &amp; AI-Assisted Web Developer
+                </div>
+                <h1 class="hero-title">Arif Handayani Firmansyah</h1>
+                <p class="hero-subtitle">
+                    Profesional di bidang teknologi informasi dengan pengalaman sekitar <strong>7 tahun</strong> dalam dukungan operasional &amp; infrastruktur IT multi-cabang, kini aktif mendorong digitalisasi proses bisnis dan pengembangan aplikasi web berbasis AI.
+                </p>
+                <div class="hero-meta">
+                    <span class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        Jakarta, Indonesia
+                    </span>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="https://wa.me/6285771129900" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        WhatsApp
+                    </a>
+                    <a href="mailto:Rifz014.ah@gmail.com" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        Kirim Email
+                    </a>
+                    <a href="https://www.linkedin.com/in/arif-handayani-firmansyah-71323a386/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+                    <button type="button" onclick="window.print()" class="btn btn-ghost no-print">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect width="12" height="8" x="6" y="14"></rect></svg>
+                        Cetak CV
+                    </button>
+                </div>
+
+                <!-- Key Metrics Strip -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-value">7+ Tahun</div>
+                        <div class="metric-label">Pengalaman Operasional &amp; Dukungan IT</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">9 Cabang</div>
+                        <div class="metric-label">Wilayah JNE Sukabumi yang Didukung</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">3 Proyek</div>
+                        <div class="metric-label">Web Live &amp; Kolaborasi Mitra Aktif</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value">8 Modul</div>
+                        <div class="metric-label">Rancangan Sistem Multi-Cabang</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profil Singkat -->
+        <section id="profil" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Profil Singkat</span>
+                    <h2 class="section-title">Infrastruktur Kuat, Sistem Terintegrasi</h2>
+                </div>
+                <div class="profile-grid">
+                    <div class="card">
+                        <p>
+                            Saya merupakan profesional di bidang teknologi informasi dengan pengalaman sekitar <strong>7 tahun</strong> dalam dukungan dan operasional IT.
+                        </p>
+                        <p>
+                            Selama bekerja di <strong>JNE Cabang Sukabumi</strong>, saya bertanggung jawab mendukung kebutuhan IT untuk <strong>9 cabang</strong> serta mengkoordinasikan tim teknisi dalam penanganan berbagai kebutuhan teknis.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <p>
+                            Pengalaman tersebut membentuk kemampuan saya dalam menangani infrastruktur IT, pemeliharaan perangkat, pemecahan masalah teknis, dan koordinasi pekerjaan secara efektif.
+                        </p>
+                        <p>
+                            Saat ini saya juga aktif mengembangkan aplikasi web, katalog digital, dan alat operasional bisnis dengan memanfaatkan alur kerja modern berbasis AI.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pengalaman Kerja -->
+        <section id="pengalaman" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. Pengalaman Kerja</span>
+                    <h2 class="section-title">Rekam Jejak Profesional</h2>
+                </div>
+
+                <div class="timeline">
+                    <!-- JNE -->
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="card timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>IT Support / Koordinasi Tim Teknisi</h3>
+                                    <p class="company-name">JNE Cabang Sukabumi &bull; 9 Cabang</p>
+                                </div>
+                                <span class="period-badge">2019 – 2026</span>
+                            </div>
+
+                            <h4 class="sub-heading">Ruang Lingkup Tanggung Jawab</h4>
+                            <ul class="check-list two-col">
+                                <li>Mendukung kebutuhan infrastruktur IT di 9 cabang.</li>
+                                <li>Mengkoordinasikan tim teknisi.</li>
+                                <li>Menangani kebutuhan pemeliharaan komputer dan perangkat pendukung.</li>
+                                <li>Melakukan perakitan dan pemeriksaan perangkat komputer.</li>
+                                <li>Melakukan instalasi ulang sistem operasi.</li>
+                                <li>Mendukung penanganan masalah printer dan perangkat lainnya.</li>
+                                <li>Melakukan pemeriksaan serta konfigurasi CCTV online.</li>
+                                <li>Mendukung kelancaran operasional cabang melalui penanganan kendala IT.</li>
+                            </ul>
+
+                            <div class="highlight-box">
+                                <strong>Nilai Pengalaman:</strong> Memberikan pemahaman mendalam mengenai pentingnya ketersediaan infrastruktur IT, koordinasi teknisi, penanganan masalah, dan dukungan teknologi untuk operasional perusahaan dengan banyak lokasi.
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Petshop -->
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="card timeline-card">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3>Kasir / Operasional Retail &amp; IT Development</h3>
+                                    <p class="company-name">Digitalisasi Bisnis Petshop</p>
+                                </div>
+                                <span class="period-badge badge-active">2026 – Sekarang</span>
+                            </div>
+                            <p>
+                                Melalui aktivitas operasional kasir, saya mendapatkan kesempatan memahami secara langsung proses penjualan, kebutuhan pelanggan, serta peluang pengembangan sistem digital untuk meningkatkan efisiensi operasional harian.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyek Live & Kolaborasi Mitra (Termasuk Pawrella) -->
+        <section id="proyek-live" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Portofolio Proyek</span>
+                    <h2 class="section-title">Proyek Live &amp; Kolaborasi Mitra</h2>
+                    <p class="section-desc">
+                        Bukti nyata implementasi web katalog, landing page publik, dan kolaborasi pengembangan sistem pelacakan operasional bersama mitra bisnis.
+                    </p>
+                </div>
+
+                <!-- Featured Story: Pawrella Petshop -->
+                <div class="card featured-partner-card">
+                    <div class="partner-logo-col">
+                        <!-- Ganti file ini dengan file logo PNG asli Pawrella jika sudah diupload ke repo -->
+                        <div class="pawrella-badge-logo" aria-label="Logo Pawrella Petshop">
+                            <div class="pawrella-icon">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
+                                    <circle cx="11" cy="4" r="2.2"></circle>
+                                    <circle cx="18" cy="8" r="2.2"></circle>
+                                    <circle cx="20" cy="14" r="2.2"></circle>
+                                    <circle cx="5" cy="9" r="2.2"></circle>
+                                    <path d="M12.5 11.5c-2.6 0-5 2-5 4.6 0 1.9 1.4 3.4 3.3 3.4 1 0 1.8-.3 2.7-.3s1.7.3 2.7.3c1.9 0 3.3-1.5 3.3-3.4 0-2.6-2.4-4.6-5-4.6h-2z"></path>
+                                </svg>
+                            </div>
+                            <span class="pawrella-wordmark">PAWRELLA</span>
+                            <span class="pawrella-tagline">Destination for your pets.</span>
+                        </div>
+                    </div>
+                    <div class="partner-story-col">
+                        <div class="status-row">
+                            <span class="status-pill pill-collab">Kolaborasi / In Progress</span>
+                            <span class="role-label">Peran: IT Developer &amp; System Partner</span>
+                        </div>
+                        <h3>Pawrella Petshop — GPS Grooming Tracker</h3>
+                        <p>
+                            Berkolaborasi langsung bersama tim <strong>Pawrella Petshop</strong> sebagai <strong>IT Developer</strong> untuk merancang dan mengembangkan sistem <strong>GPS Grooming Tracker</strong> guna mendukung layanan *house-call grooming*.
+                        </p>
+                        <p>
+                            Tujuannya adalah mempermudah pemantauan lokasi tim grooming di lapangan secara lebih transparan, mempercepat koordinasi jadwal kedatangan ke rumah pelanggan, serta merapikan alur operasional dan layanan digital Pawrella ke depannya.
+                        </p>
+                        <div class="tech-tags">
+                            <span>GPS Tracking</span>
+                            <span>Operasional House-Call</span>
+                            <span>Web Dashboard</span>
+                            <span>Kolaborasi Mitra</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Websites Grid -->
+                <div class="live-projects-grid">
+                    <article class="card live-card">
+                        <div class="status-row">
+                            <span class="status-pill pill-live">Live</span>
+                            <span class="role-label">E-Catalog Retail</span>
+                        </div>
+                        <h3>Laras Satwa Graha — E-Catalog</h3>
+                        <p>
+                            Katalog produk digital berbasis web untuk mempermudah pelanggan melihat informasi produk, kategori, dan kebutuhan petshop secara cepat dari HP maupun desktop.
+                        </p>
+                        <div class="live-card-footer">
+                            <a href="https://larassatwagraha.web.id" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                Kunjungi larassatwagraha.web.id &#8599;
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="card live-card">
+                        <div class="status-row">
+                            <span class="status-pill pill-live">Live</span>
+                            <span class="role-label">Web Landing Page</span>
+                        </div>
+                        <h3>FreeMovie — Web Listing Film</h3>
+                        <p>
+                            Landing page publik untuk katalog dan informasi film dengan tampilan ringan, responsif, dan optimasi akses yang cepat untuk pengunjung.
+                        </p>
+                        <div class="live-card-footer">
+                            <a href="https://freemovie.web.id" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                Kunjungi freemovie.web.id &#8599;
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Open Jasa: AI-Assisted Fullstack / Web App -->
+        <section id="layanan" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04. Layanan Jasa (By Request)</span>
+                    <h2 class="section-title">Pembuatan Web &amp; Aplikasi Berbasis AI</h2>
+                    <p class="section-desc">
+                        Membantu UMKM, toko retail, dan bisnis layanan mendigitalisasi operasional melalui pengembangan cepat berbasis web dan alur kerja AI.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="card service-card">
+                        <div class="service-icon">01</div>
+                        <h3>Landing Page &amp; E-Catalog</h3>
+                        <p>Pembuatan website profil usaha, portofolio, atau katalog produk responsif yang siap online dan terhubung langsung ke WhatsApp.</p>
+                        <ul class="check-list">
+                            <li>Desain bersih &amp; mobile-friendly</li>
+                            <li>Siap deploy di domain custom</li>
+                        </ul>
+                    </div>
+
+                    <div class="card service-card">
+                        <div class="service-icon">02</div>
+                        <h3>Web App &amp; Dashboard Internal</h3>
+                        <p>Digitalisasi pencatatan manual menjadi sistem web ringan untuk stok opname, kasir, jadwal booking, atau pemantauan tim lapangan.</p>
+                        <ul class="check-list">
+                            <li>Alur sesuai operasional bisnis nyata</li>
+                            <li>Berbasis cloud / spreadsheet / database</li>
+                        </ul>
+                    </div>
+
+                    <div class="card service-card">
+                        <div class="service-icon">03</div>
+                        <h3>AI-Assisted Development &amp; Otomasi</h3>
+                        <p>Pemanfaatan AI untuk mempercepat pembuatan prototipe aplikasi, formulir otomatis, serta integrasi alur kerja bisnis yang lebih efisien.</p>
+                        <ul class="check-list">
+                            <li>Scope kerja &amp; batas revisi transparan</li>
+                            <li>Biaya domain, hosting &amp; API terpisah</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inisiatif Digitalisasi -->
+        <section id="digitalisasi" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05. Digitalisasi Bisnis Petshop</span>
+                    <h2 class="section-title">Inisiatif Pengembangan Sistem</h2>
+                </div>
+
+                <!-- Tabs -->
+                <div class="tabs no-print" role="tablist">
+                    <button class="tab-btn active" data-tab="all">Semua (4)</button>
+                    <button class="tab-btn" data-tab="katalog">Katalog Digital</button>
+                    <button class="tab-btn" data-tab="grooming">Booking Grooming</button>
+                    <button class="tab-btn" data-tab="database">Database Pelanggan</button>
+                    <button class="tab-btn" data-tab="reminder">Pengingat Otomatis</button>
+                </div>
+
+                <div class="initiative-grid">
+                    <div class="card initiative-card" data-category="katalog">
+                        <div class="card-index">A</div>
+                        <h3>Katalog Produk Digital</h3>
+                        <div class="init-group">
+                            <h4>Tujuan</h4>
+                            <ul>
+                                <li>Mempermudah pelanggan melihat informasi produk.</li>
+                                <li>Membantu penyajian informasi produk.</li>
+                                <li>Mendukung aktivitas penjualan.</li>
+                            </ul>
+                        </div>
+                        <div class="init-group">
+                            <h4>Dokumentasi</h4>
+                            <ul>
+                                <li>Tampilan katalog.</li>
+                                <li>Alur pelanggan mengakses produk.</li>
+                                <li>Contoh informasi produk.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card initiative-card" data-category="grooming">
+                        <div class="card-index">B</div>
+                        <h3>Pemesanan Grooming Online</h3>
+                        <div class="init-group">
+                            <h4>Tujuan</h4>
+                            <ul>
+                                <li>Mempermudah pelanggan melakukan pemesanan layanan.</li>
+                                <li>Membantu pengelolaan jadwal grooming.</li>
+                                <li>Mengurangi proses pemesanan manual.</li>
+                            </ul>
+                        </div>
+                        <div class="init-group">
+                            <h4>Dokumentasi</h4>
+                            <ul>
+                                <li>Alur pemesanan &amp; formulir booking.</li>
+                                <li>Proses konfirmasi.</li>
+                                <li>Pengelolaan jadwal.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card initiative-card" data-category="database">
+                        <div class="card-index">C</div>
+                        <h3>Database Pelanggan</h3>
+                        <div class="init-group">
+                            <h4>Tujuan</h4>
+                            <ul>
+                                <li>Membantu pengelolaan informasi pelanggan.</li>
+                                <li>Mendukung pencatatan riwayat transaksi.</li>
+                                <li>Menjadi dasar aktivitas pemasaran &amp; layanan pelanggan.</li>
+                            </ul>
+                        </div>
+                        <div class="init-group">
+                            <h4>Dokumentasi</h4>
+                            <ul>
+                                <li>Struktur data pelanggan.</li>
+                                <li>Hubungan pelanggan dan transaksi.</li>
+                                <li>Contoh tampilan pengelolaan data (data sensitif disamarkan).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card initiative-card" data-category="reminder">
+                        <div class="card-index">D</div>
+                        <h3>Pengingat Pembelian Ulang Otomatis</h3>
+                        <div class="init-group">
+                            <h4>Tujuan</h4>
+                            <ul>
+                                <li>Membantu mengingatkan pelanggan untuk melakukan pembelian ulang.</li>
+                                <li>Mendukung strategi mempertahankan pelanggan.</li>
+                                <li>Membantu aktivitas pemasaran secara lebih terstruktur.</li>
+                            </ul>
+                        </div>
+                        <div class="init-group">
+                            <h4>Dokumentasi</h4>
+                            <ul>
+                                <li>Alur transaksi hingga pengingat &amp; aturan waktu.</li>
+                                <li>Contoh pesan otomatis dengan data fiktif.</li>
+                                <li>Indikator keberhasilan pembelian ulang.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Konsep Sistem Multi-Cabang -->
+        <section id="konsep-sistem" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">06. Rancangan Sistem</span>
+                    <h2 class="section-title">Sistem Manajemen Petshop Multi-Cabang</h2>
+                    <p class="section-desc">
+                        Bisnis petshop dengan banyak cabang membutuhkan sistem terpadu untuk mengelola transaksi, persediaan, pelanggan, dan layanan dalam satu lingkungan operasional.
+                    </p>
+                </div>
+
+                <div class="status-banner">
+                    <span class="status-tag status-concept">Status: Rancangan Sistem &amp; Konsep Pengembangan</span>
+                    <p>Dokumentasi memisahkan bagian yang sudah berupa <strong>prototype</strong> dari bagian yang masih berupa <strong>desain konsep</strong>.</p>
+                </div>
+
+                <h3 class="sub-section-title">8 Modul yang Dirancang</h3>
+                <div class="modules-grid">
+                    <div class="module-card"><span class="mod-num">01</span>Sistem kasir dan penjualan</div>
+                    <div class="module-card"><span class="mod-num">02</span>Pengelolaan persediaan barang per cabang</div>
+                    <div class="module-card"><span class="mod-num">03</span>Database pelanggan dan hewan peliharaan</div>
+                    <div class="module-card"><span class="mod-num">04</span>Pemesanan grooming</div>
+                    <div class="module-card"><span class="mod-num">05</span>Pengelolaan layanan klinik hewan</div>
+                    <div class="module-card"><span class="mod-num">06</span>Pengelolaan penitipan hewan</div>
+                    <div class="module-card"><span class="mod-num">07</span>Laporan penjualan dan operasional</div>
+                    <div class="module-card"><span class="mod-num">08</span>Pengelolaan pengguna dan hak akses</div>
+                </div>
+
+                <h3 class="sub-section-title">Konsep Arsitektur Teknologi (Offline-First)</h3>
+                <div class="arch-flow">
+                    <div class="arch-node">
+                        <strong>Aplikasi Web &amp; Kasir Desktop</strong>
+                        <span>Operasional cabang harian</span>
+                    </div>
+                    <div class="arch-arrow">&#8594;</div>
+                    <div class="arch-node">
+                        <strong>Penyimpanan Lokal</strong>
+                        <span>Tetap jalan saat offline</span>
+                    </div>
+                    <div class="arch-arrow">&#8594;</div>
+                    <div class="arch-node">
+                        <strong>Sinkronisasi Otomatis</strong>
+                        <span>Saat internet tersedia</span>
+                    </div>
+                    <div class="arch-arrow">&#8594;</div>
+                    <div class="arch-node arch-node-primary">
+                        <strong>Database Pusat</strong>
+                        <span>Data terpusat multi-cabang</span>
+                    </div>
+                </div>
+
+                <div class="card doc-list-card">
+                    <h4>Dokumentasi yang Ditampilkan</h4>
+                    <div class="pill-group">
+                        <span class="pill">Diagram alur sistem</span>
+                        <span class="pill">Diagram hubungan database</span>
+                        <span class="pill">Rancangan tampilan aplikasi</span>
+                        <span class="pill">Struktur modul</span>
+                        <span class="pill">Diagram proses transaksi &amp; sinkronisasi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kemampuan Teknis & Arah Karier -->
+        <section id="keahlian" class="section bg-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">07. Keahlian &amp; Visi</span>
+                    <h2 class="section-title">Kemampuan Teknis &amp; Arah Karier</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="card">
+                        <h3 class="card-heading">Infrastruktur IT</h3>
+                        <ul class="check-list">
+                            <li>Perakitan komputer</li>
+                            <li>Pemeliharaan komputer dan laptop</li>
+                            <li>Instalasi ulang sistem operasi</li>
+                            <li>Pemeriksaan dan penanganan perangkat keras</li>
+                            <li>Pemeliharaan printer</li>
+                            <li>Pemeriksaan dan konfigurasi CCTV online</li>
+                            <li>Koordinasi penanganan masalah teknis</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3 class="card-heading">Analisis &amp; Pengembangan Sistem</h3>
+                        <ul class="check-list">
+                            <li>Pemahaman proses operasional</li>
+                            <li>Identifikasi peluang digitalisasi</li>
+                            <li>Penyusunan alur kerja</li>
+                            <li>Perancangan konsep sistem</li>
+                            <li>Pemanfaatan AI untuk membantu pengembangan aplikasi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="career-box">
+                    <h3>Arah Pengembangan Karier</h3>
+                    <div class="pill-group center">
+                        <span class="pill pill-light">Pengelolaan Infrastruktur IT</span>
+                        <span class="pill pill-light">IT Operations</span>
+                        <span class="pill pill-light">Analisis Sistem Bisnis</span>
+                        <span class="pill pill-light">Implementasi Aplikasi</span>
+                        <span class="pill pill-light">Digitalisasi Proses Bisnis</span>
+                    </div>
+                    <blockquote class="career-quote">
+                        &ldquo;Saya percaya teknologi harus memberikan manfaat nyata bagi operasional perusahaan, pengguna, dan pelanggan.&rdquo;
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="section">
+            <div class="container">
+                <div class="contact-card">
+                    <span class="section-tag">08. Kontak</span>
+                    <h2>Mari Terhubung &amp; Berkolaborasi</h2>
+                    <p>Terbuka untuk diskusi seputar pengelolaan infrastruktur IT, operasional teknologi, maupun jasa pembuatan aplikasi web untuk digitalisasi bisnis.</p>
+
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <span class="contact-label">Telepon / WhatsApp</span>
+                            <a href="https://wa.me/6285771129900" target="_blank" rel="noopener noreferrer" class="contact-value">085771129900</a>
+                            <button type="button" class="copy-btn no-print" data-copy="085771129900">Salin Nomor</button>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:Rifz014.ah@gmail.com" class="contact-value">Rifz014.ah@gmail.com</a>
+                            <button type="button" class="copy-btn no-print" data-copy="Rifz014.ah@gmail.com">Salin Email</button>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/arif-handayani-firmansyah-71323a386/" target="_blank" rel="noopener noreferrer" class="contact-value">arif-handayani-firmansyah</a>
+                            <a href="https://www.linkedin.com/in/arif-handayani-firmansyah-71323a386/" target="_blank" rel="noopener noreferrer" class="copy-btn no-print">Buka Profil</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Arif Handayani Firmansyah &bull; Jakarta, Indonesia</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">Berhasil disalin!</div>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => navLinks.classList.remove('open'));
+        });
+
+        // Filter Tabs for Digitalisasi Section
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const initCards = document.querySelectorAll('.initiative-card');
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const target = btn.getAttribute('data-tab');
+                initCards.forEach(card => {
+                    if (target === 'all' || card.getAttribute('data-category') === target) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Copy to Clipboard & Toast
+        const toast = document.getElementById('toast');
+        document.querySelectorAll('button[data-copy]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const text = btn.getAttribute('data-copy');
+                navigator.clipboard.writeText(text).then(() => {
+                    toast.textContent = `Disalin: ${text}`;
+                    toast.classList.add('show');
+                    setTimeout(() => toast.classList.remove('show'), 2200);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
