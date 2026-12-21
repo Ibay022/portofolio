@@ -12,6 +12,9 @@
 </head>
 <body>
 
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
     <!-- Navbar -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
@@ -200,19 +203,8 @@
                 <!-- Featured Story: Pawrella Petshop -->
                 <div class="card featured-partner-card">
                     <div class="partner-logo-col">
-                        <!-- Ganti file ini dengan file logo PNG asli Pawrella jika sudah diupload ke repo -->
-                        <div class="pawrella-badge-logo" aria-label="Logo Pawrella Petshop">
-                            <div class="pawrella-icon">
-                                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor">
-                                    <circle cx="11" cy="4" r="2.2"></circle>
-                                    <circle cx="18" cy="8" r="2.2"></circle>
-                                    <circle cx="20" cy="14" r="2.2"></circle>
-                                    <circle cx="5" cy="9" r="2.2"></circle>
-                                    <path d="M12.5 11.5c-2.6 0-5 2-5 4.6 0 1.9 1.4 3.4 3.3 3.4 1 0 1.8-.3 2.7-.3s1.7.3 2.7.3c1.9 0 3.3-1.5 3.3-3.4 0-2.6-2.4-4.6-5-4.6h-2z"></path>
-                                </svg>
-                            </div>
-                            <span class="pawrella-wordmark">PAWRELLA</span>
-                            <span class="pawrella-tagline">Destination for your pets.</span>
+                        <div class="partner-logo-frame">
+                            <img src="logo-full.png" alt="Logo Pawrella Petshop - Destination for your pets" class="partner-logo-img">
                         </div>
                     </div>
                     <div class="partner-story-col">
@@ -222,7 +214,7 @@
                         </div>
                         <h3>Pawrella Petshop — GPS Grooming Tracker</h3>
                         <p>
-                            Berkolaborasi langsung bersama tim <strong>Pawrella Petshop</strong> sebagai <strong>IT Developer</strong> untuk merancang dan mengembangkan sistem <strong>GPS Grooming Tracker</strong> guna mendukung layanan *house-call grooming*.
+                            Berkolaborasi langsung bersama tim <strong>Pawrella Petshop</strong> sebagai <strong>IT Developer</strong> untuk merancang dan mengembangkan sistem <strong>GPS Grooming Tracker</strong> guna mendukung layanan <em>house-call grooming</em>.
                         </p>
                         <p>
                             Tujuannya adalah mempermudah pemantauan lokasi tim grooming di lapangan secara lebih transparan, mempercepat koordinasi jadwal kedatangan ke rumah pelanggan, serta merapikan alur operasional dan layanan digital Pawrella ke depannya.
@@ -575,6 +567,15 @@
     <div class="toast" id="toast">Berhasil disalin!</div>
 
     <script>
+        // Top Scroll Progress Bar
+        const scrollProgress = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+            scrollProgress.style.width = `${progress}%`;
+        });
+
         // Mobile Menu Toggle
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
